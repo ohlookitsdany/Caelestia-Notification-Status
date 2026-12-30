@@ -3,7 +3,7 @@
 A bell for the status icons in the [Caelestia](https://github.com/caelestia-dots/shell) bar, next to the speaker, network and Bluetooth icons.
 
 - **Left click:** toggle the notification panel (the sidebar), so you don't have to drag in from the right edge.
-- **Right click:** toggle Do Not Disturb.
+- **Right click:** toggle Do Not Disturb. 
 - **Do Not Disturb on:** the bell turns into a slashed bell.
 - **Notifications waiting in the panel:** a small dot appears on the bell, and goes away when the panel is empty.
 - No hover popout.
@@ -18,8 +18,8 @@ It follows the same Do Not Disturb setting as the Toggles panel and the keyboard
 ## Install
 
 ```
-git clone <this repo>
-cd <this repo>
+git clone https://github.com/ohlookitsdany/Caelestia-Notification-Status.git
+cd Caelestia-Notification-Status
 ./install.sh
 caelestia shell restart -d
 ```
